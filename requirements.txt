@@ -1,0 +1,5 @@
+numpy
+scipy       # median filter
+librosa     # short-time foruier transform
+matplotlib  # plotting
+PyQt6       # plotting
