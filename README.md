@@ -9,9 +9,11 @@ The DCF77 signal is a longwave time signal broadcast by the DCF77 radio station 
 [more info](https://en.wikipedia.org/wiki/DCF77)
 
 ## Modulated Signal
+Example bit string "110100100" modulated. Note and compare the time gaps between the "blocks". \
 <img src="plots/modulation.png" width="600">
 
 ## Short-time Fourier Transform of modulated signal
+Example bit string "110100100" modulated. Note and compare the time gaps between the "blocks". \
 <img src="plots/demodulation.png" width="600">
 
 ## Install
@@ -22,6 +24,6 @@ which python3                                   # check use of virtual env
 python3 -m pip install -r requirements.txt      # install libraries
 ```
 ## Run Example
-Modulates and demodulates example bitstring:\
+Modulates and demodulates example bitstringex:\
 `source venv/bin/activate && python3 main.py`
 
